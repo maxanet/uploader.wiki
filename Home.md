@@ -7,3 +7,5 @@ Maxanet Uploader AP testing cheat sheet
   * username is **apptest**
   * password is **aptst0413**
   * Publish URL is **https://www.maxanet.com/cgi-bin/mrnewinv.cgi**
+
+Example URL to view test upload: https://www.maxanet.com/cgi-bin/mmlist.cgi?exampled1/category/ALL
