@@ -1,4 +1,4 @@
-Maxanet Uploader AP testing cheat sheet
+Maxanet Uploader credentials testing cheat sheet
 
 * login
  * workgroup **exampled** password **nexd123pw4**
